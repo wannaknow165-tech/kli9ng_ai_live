@@ -1,0 +1,6 @@
+{
+  "name": "ReelsVault — דשבורד גלריית טיקטוק",
+  "description": "דשבורד אישי וגלריית וידאו להורדה, שמירה, צפייה וארגון של סרטוני טיקטוק באיכות מלאה מתוך קישור ישיר.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
